@@ -1,9 +1,9 @@
-id = "herdr-zcode"
-name = "Herdr ZCode"
-version = "0.1.0"
+id = "rxho.herdr-zcode"
+name = "ZCode"
+version = "0.2.0"
 min_herdr_version = "0.9.2"
 license = "MIT"
-description = "ZCode agent support: reports zcode pane state (working/blocked/idle) to herdr and enables session restore"
+description = "ZCode agent support: live pane state (working/blocked/idle) with tool context, stays working while subagents run, session restore"
 platforms = ["macos", "linux", "windows"]
 
 [[startup]]

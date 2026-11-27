@@ -2,7 +2,7 @@
 /**
  * Install / remove / report status of the zcode -> herdr integration hooks.
  *
- * Invoked by the herdr-zcode plugin (actions and the startup hook). It keeps
+ * Invoked by the rxho.herdr-zcode plugin (actions and the startup hook). It keeps
  * a stable copy of the reporter script in the plugin's herdr-managed config
  * dir and registers it under hooks.events.* in zcode's CLI settings file,
  * replacing any earlier copies of the same integration (matched by script
@@ -38,7 +38,7 @@ function envDir(name) {
   if (!d) {
     console.error(
       `${name} is not set; run this via ` +
-        "`herdr plugin action invoke herdr-zcode.<action>` instead."
+        "`herdr plugin action invoke rxho.herdr-zcode.<action>` instead."
     );
     process.exit(1);
   }
@@ -193,7 +193,7 @@ function status() {
     console.log("state: installed — restart zcode sessions to pick the hooks up");
   } else {
     console.log(
-      "state: not fully installed — run herdr plugin action invoke herdr-zcode.install-hooks"
+      "state: not fully installed — run herdr plugin action invoke rxho.herdr-zcode.install-hooks"
     );
   }
 }
